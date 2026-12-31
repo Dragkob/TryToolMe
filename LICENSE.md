@@ -1,5 +1,5 @@
 # **TryToolMe Source-Available License**    
-**Copyright © 2026 - present  
+**Copyright © 2027 - present  
 Dragkob**
 
 
